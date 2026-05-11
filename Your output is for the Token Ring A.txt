@@ -1,0 +1,88 @@
+Your output is for the Token Ring Algorithm, not Berkeley Algorithm.
+
+Token Ring Algorithm — Short Explanation
+Concept
+Processes are connected in a logical ring.
+A special token moves from one process to another.
+Only the process holding the token can enter the Critical Section (CS).
+Ensures mutual exclusion in Distributed Systems.
+How Program Works
+Step 1: Input Number of Processes
+Enter number of processes: 3
+
+Processes are:
+
+P0, P1, P2
+Step 2: Token Starts with Process 0
+
+Output:
+
+Token is with Process 0
+
+Only Process 0 can request Critical Section.
+
+Step 3: Process 0 Decision
+
+Input:
+
+0
+
+Meaning:
+
+No, process does not want Critical Section
+
+Output:
+
+Process 0 skipped Critical Section
+
+Token moves to next process.
+
+Step 4: Token Goes to Process 1
+
+Output:
+
+Token is with Process 1
+
+Input:
+
+1
+
+Meaning:
+
+Yes, process wants Critical Section
+
+Output:
+
+Process 1 ENTERED Critical Section
+Process 1 EXITED Critical Section
+
+After execution, token passes to next process.
+
+Step 5: Token Goes to Process 2
+
+Input:
+
+0
+
+Meaning process skips CS.
+
+Output:
+
+Process 2 skipped Critical Section
+Step 6: Stop Simulation
+
+Input:
+
+0
+
+Simulation ends.
+
+Main Idea
+Token controls access to Critical Section.
+Only one process enters CS at a time.
+Prevents deadlock and race condition.
+Simple Viva Explanation
+
+You can say:
+
+“In Token Ring Algorithm, a token circulates among processes in ring order. Only the process holding the token can enter the critical section, ensuring mutual exclusion.”
